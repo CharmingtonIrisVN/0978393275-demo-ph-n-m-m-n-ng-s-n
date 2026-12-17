@@ -1,0 +1,6 @@
+{
+  "name": "NASANI SMART AGRICULTURE ERP 2027",
+  "description": "Hệ thống quản trị nông sản thông minh NASANI 2027 — Kết nối nông nghiệp, tối ưu quản trị, phát triển bền vững.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
